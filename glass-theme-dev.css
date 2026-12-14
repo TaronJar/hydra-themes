@@ -1,0 +1,78 @@
+/* Glass Theme — development foundation
+ * Experimental stylesheet for the new standalone glass theme.
+ * Keep this file outside /themes until the design is ready for publication.
+ */
+
+:root {
+  --glass-background: rgba(12, 15, 21, 0.96);
+  --glass-surface: rgba(25, 30, 39, 0.82);
+  --glass-surface-soft: rgba(255, 255, 255, 0.055);
+  --glass-surface-hover: rgba(255, 255, 255, 0.09);
+  --glass-border: rgba(255, 255, 255, 0.12);
+
+  --text-primary: #ffffff;
+  --text-secondary: #c5cbd3;
+  --text-muted: #858d99;
+
+  --accent: #79baff;
+}
+
+/* Global foundation */
+body {
+  background-color: #0c0f15;
+  color: var(--text-primary);
+}
+
+/* Main application frame */
+.title-bar {
+  background-color: rgba(19, 24, 32, 0.94);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--glass-border);
+  color: var(--text-primary);
+}
+
+.sidebar {
+  background-color: rgba(19, 24, 32, 0.92);
+  backdrop-filter: blur(22px);
+  border-right: 1px solid var(--glass-border);
+  color: var(--text-primary);
+}
+
+.container__content {
+  color: var(--text-primary);
+}
+
+/* Navigation */
+.sidebar__menu-item {
+  color: var(--text-secondary);
+}
+
+.sidebar__menu-item--active {
+  color: var(--text-primary);
+  background-color: var(--glass-surface-soft);
+}
+
+/* Buttons */
+.button--primary {
+  color: #ffffff;
+}
+
+.button--outline {
+  color: #ffffff;
+  border-color: var(--glass-border);
+}
+
+.button--dark {
+  color: #ffffff;
+}
+
+/* Game surfaces */
+.game-card,
+.library-game-card__wrapper {
+  border: 1px solid var(--glass-border);
+}
+
+/* Settings */
+.settings__content {
+  color: var(--text-primary);
+}
